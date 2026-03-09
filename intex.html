@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nature's Soup Nest</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f7fff7;
+line-height:1.6;
+}
+
+/* Navbar */
+
+nav{
+background:#2e7d32;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+position:sticky;
+top:0;
+}
+
+nav h2{
+font-size:24px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Hero */
+
+.hero{
+height:80vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url('https://images.unsplash.com/photo-1547592166-23ac45744acd');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:22px;
+margin-top:10px;
+}
+
+/* Sections */
+
+section{
+padding:60px 10%;
+}
+
+section h2{
+color:#2e7d32;
+margin-bottom:20px;
+text-align:center;
+}
+
+/* Menu */
+
+.menu-category{
+margin-bottom:40px;
+}
+
+.menu-category h3{
+color:#1b5e20;
+margin-bottom:10px;
+}
+
+.menu-category ul{
+list-style:square;
+padding-left:20px;
+}
+
+/* Contact */
+
+.contact-box{
+background:#e8f5e9;
+padding:25px;
+border-radius:8px;
+text-align:center;
+}
+
+/* Footer */
+
+footer{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* WhatsApp Button */
+
+.whatsapp-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+font-size:16px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.whatsapp-btn:hover{
+background:#1ebd5a;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<h2>Nature's Soup Nest</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<div class="hero" id="home">
+
+<h1>Nature's Soup Nest</h1>
+
+<p><strong>Skip the Junk, Sip the Health</strong></p>
+
+<p>Fresh • Traditional • Healthy</p>
+
+</div>
+
+<!-- About -->
+
+<section id="about">
+
+<h2>About Us</h2>
+
+<p>
+Welcome to <strong>Nature’s Soup Nest</strong> — your destination for authentic,
+traditional, and healthy food straight from nature’s kitchen.
+Our motto is <strong>“Skip the Junk, Sip the Health”</strong>, and we live by it every day.
+</p>
+
+<br>
+
+<p>
+From refreshing juices like <strong>Amla Juice, ABC Juice,
+White Pumpkin Juice, Bitter Gourd Juice</strong> to nourishing soups such as
+<strong>Oak Fern Root Soup, Moringa Soup, Horse Gram Soup,
+Banana Stem Soup</strong>, we bring you wholesome
+recipes rooted in tradition.
+</p>
+
+<br>
+
+<p>
+We also offer ready-to-use delicacies like <strong>Pirandai Pickle,
+Vatha Kulambu, Small Onion Thokku</strong>, all crafted with care and authenticity.
+</p>
+
+</section>
+
+<!-- Menu -->
+
+<section id="menu">
+
+<h2>Our Menu</h2>
+
+<div class="menu-category">
+
+<h3>🍲 Soups</h3>
+
+<ul>
+<li><strong>Oak Fern Root Soup</strong> – Beneficial for joint and bone health</li>
+<li><strong>Banana Stem Soup</strong> – Detoxifying, supports kidney health & weight loss</li>
+<li><strong>Moringa Leaves Soup</strong> – Rich in vitamins & iron</li>
+<li><strong>Horse Gram Soup</strong> – Boosts immunity & digestion</li>
+</ul>
+
+</div>
+
+<div class="menu-category">
+
+<h3>🥤 Juices</h3>
+
+<ul>
+<li><strong>Amla Juice</strong> – Detoxifies body & improves eyesight</li>
+<li><strong>White Pumpkin Juice</strong> – Supports heart & weight management</li>
+<li><strong>Karela Juice</strong> – Helps regulate blood sugar</li>
+<li><strong>ABC Juice (Amla Beetroot Carrot)</strong> – Boosts immunity & skin glow</li>
+</ul>
+
+</div>
+
+<div class="menu-category">
+
+<h3>🌱 Sprouts</h3>
+
+<ul>
+<li>Green Moong</li>
+<li>Kala Channa</li>
+<li>Horse Gram</li>
+<li>Methi (Fenugreek)</li>
+<li>Bajra (Pearl Millet)</li>
+<li>Mixed Sprouts Salad</li>
+</ul>
+
+</div>
+
+<div class="menu-category">
+
+<h3>🍛 Ready-to-Use Delicacies</h3>
+
+<ul>
+<li>Pirandai Pickle</li>
+<li>Vatha Kulambu</li>
+<li>Small Onion Thokku</li>
+<li>Mixed Millets Laddoo</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact-box">
+
+<p><strong>Contact Person:</strong> Sridhar G</p>
+
+<p><strong>Phone:</strong> 9738076999</p>
+
+<p>Door delivery & bulk orders available on request.</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Nature's Soup Nest | Skip the Junk, Sip the Health</p>
+
+</footer>
+
+<!-- WhatsApp Order Button -->
+
+<a href="https://wa.me/919738076999?text=Hello%20I%20want%20to%20order%20from%20Nature's%20Soup%20Nest"
+class="whatsapp-btn" target="_blank">
+Order on WhatsApp
+</a>
+
+</body>
+</html>
